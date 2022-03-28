@@ -3,10 +3,8 @@
 
 You are changing or extending the factory 230V wiring of the machine with the installation. This means that you always run the risk of a life-threatening electric shock, be it due to errors during installation, insufficiently insulated contacts, brittle insulation on older cables, etc. You must be aware of this, you do the installation at your own risk! 
 
-If you are not able to do it professionally or if you are not sure, please look for a professional! For someone with basic knowledge in electrical engineering the installation is no problem. We are happy to help with specific questions, but we can not and do not want to take the responsibility for your conversion from you!
-
+Please be careful! Do not work on the machine when its plugged in.
 A possibly still existing warranty on newer machines is of course voided by the installation, you must also be aware of this.
-
 
 If you installed the software successfully on your Arduino you can proceed with the assembly.
 Try out the basic setup before placing the parts inside of the machine to test if all the parts are working and the wiring is correct.
