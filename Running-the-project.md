@@ -5,6 +5,7 @@
 * Text Editor or any IDE ( optional )
 * [Node.js](https://nodejs.org/en/download/) to build and run the frontend locally ( optional )
 
+## Uploading Arduino Sketch
 1. Download the latest version of the project from this repo. 
 2. Install all the required [Arduino](https://docs.arduino.cc/software/ide-v1/tutorials/installing-libraries/) libs
 3. Open the project with the Arduino IDE
