@@ -40,4 +40,4 @@ Screw in the new thermocouple m4 screw. Make sure to apply some thermal paste.
 * Gaggia 9403: Unplug the stock steam thermostat which is located on the left side of the boiler when looking from above ![Group 1](https://user-images.githubusercontent.com/44913260/160447801-84a68678-d16b-41b7-abbc-0f4eb562268e.png)
 5. Now you can connect the blue wire with pin 1 of the relay and the grey wire with pin 2 using spade connectors.
 
-If all the cables are isolated and attached securely you are now ready to test the PID.
+If all the cables are isolated and attached securely you are ready to test the PID.
