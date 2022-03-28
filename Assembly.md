@@ -29,7 +29,7 @@ If you hit the connect button you should be able to see the temperature and the 
 2. Prepare two cables with and screw them in the SSR Relay. The ends of the cable should have male adapters.
 3. Depending on you version of the Gaggia find a place to mount the SSR Relay on a wall inside the Gaggia.
 4. The following part will be the trickiest. 
-* Gaggia 9303: you need to unscrew the stock steam thermostat ( Nr. 5 in the [schematic](https://github.com/lukasdo/Decent-Gaggia/wiki/Schematics#gaggia-classic-9303) )
-* Gaggia 9403:![Group 1](https://user-images.githubusercontent.com/44913260/160447801-84a68678-d16b-41b7-abbc-0f4eb562268e.png)
+* Gaggia 9303: Unscrew the stock steam thermostat ( Nr. 5 in the [schematic](https://github.com/lukasdo/Decent-Gaggia/wiki/Schematics#gaggia-classic-9303) )
+* Gaggia 9403: Unplug the stock steam thermostat which is located on the left side of the boiler when looking from above ![Group 1](https://user-images.githubusercontent.com/44913260/160447801-84a68678-d16b-41b7-abbc-0f4eb562268e.png)
 
 
