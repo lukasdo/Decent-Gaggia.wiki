@@ -1,4 +1,4 @@
-# Bill of materials
+
  First of all you should check which [Gaggia](https://clevercoffee.de/gaggia-classic-9403-pid-only/) machine you have. All principles can be applied to other manufacturers.
 
 ## Base components
