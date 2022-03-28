@@ -28,4 +28,6 @@ If you hit the connect button you should be able to see the temperature and the 
 1. Take off the lid so that you can access the internals of the Gaggia.
 2. Prepare two cables with and screw them in the SSR Relay. The ends of the cable should have male adapters.
 3. Depending on you version of the Gaggia find a place to mount the SSR Relay on a wall inside the Gaggia.
-4. The following part will be the trickiest. If you have the Gaggia 9303 you need to unscrew the stock boiler thermostat. For the Gaggia 9403 you don't
+4. The following part will be the trickiest. 
+* Gaggia 9303: you need to unscrew the stock boiler thermostat
+* Gaggia 9403: 
