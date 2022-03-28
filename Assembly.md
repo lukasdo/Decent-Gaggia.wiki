@@ -1,6 +1,7 @@
 # Initial setup
 
-Try out the initial setup before placing the parts inside of the machine.
+Try out the basic setup before placing the parts inside of the machine to test if all the parts are working and the wiring is correct.
+## Basic PID setup
 
 First step would be to connect the thermocouple with the Arduino using the following pins.  
 | Arduino | MAX6675     |
@@ -16,5 +17,6 @@ Second step is to connect the SSR Relay with the Arduino using the following pin
 | ----------- | ----------- |
 | 4           | GND       |
 | 3           | 14        |
+
 
 
