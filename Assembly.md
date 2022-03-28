@@ -2,6 +2,7 @@
 
 If you installed the software successfully on your Arduino you can proceed with the assembly.
 Try out the basic setup before placing the parts inside of the machine to test if all the parts are working and the wiring is correct.
+
 ## Basic PID setup
 
 First step would be to connect the thermocouple with the Arduino using the following pins.  
@@ -20,5 +21,11 @@ Second step is to connect the SSR Relay with the Arduino using the following pin
 | 3           | 14        |
 
 That's it for now. Connect the Arduino to a power source and visit the webpage under http://YOUR_ARDUINO_IP:8080. 
-If you hit the connect button you should be able to see the room temperature and the light of the SSR Relay should be flicking.
+If you hit the connect button you should be able to see the temperature and the red light of the SSR Relay should be flicking.
 
+## Basic PID setup modifying the Gaggia
+
+1. Take off the lid so that you can access the internals of the Gaggia.
+2. Prepare two cables with and screw them in the SSR Relay. The ends of the cable should have male adapters.
+3. Depending on you version of the Gaggia find a place to mount the SSR Relay on a wall inside the Gaggia.
+4. The following part will be the trickiest. If you have the Gaggia 9303 you need to unscrew the stock boiler thermostat. For the Gaggia 9403 you don't
