@@ -22,3 +22,12 @@ The frontend can be run locally on your machine using the react scripts listed i
 2. Run `npm run dist` in the cli
 3. Now you got a StaticFiles.h and a StaticFiles.ino file in the backend folder. Copy the content of *.ino file to the .h file and save the changes.
 4. Delete the StaticFiles.ino file and upload the Arduino Sketch. The frontend changes should be visible now.
+
+## Arduino libs
+            - source-url: https://github.com/br3ttb/Arduino-PID-Library.git
+            - source-url: https://github.com/me-no-dev/ESPAsyncWebServer.git
+            - source-url: https://github.com/me-no-dev/AsyncTCP.git
+            - source-url: https://github.com/bblanchon/ArduinoJson.git
+            - name: MAX6675 library
+            - source-url: https://github.com/jandrassy/ArduinoOTA.git
+            - source-url: https://github.com/interactive-matter/aJson.git
